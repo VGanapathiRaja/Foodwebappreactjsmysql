@@ -1,0 +1,39 @@
+.hoombook{
+    padding: 75px 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bookleft,.bookright{
+    padding: 20px 25px;
+    margin: 10px 15px;
+    width: 600px;
+}
+.bookleft label{
+    font-size: 18px;
+    padding: 10px 0;
+}
+.bookleft input{
+    padding: 10px 5px;
+    width: 100%;
+    color: black;
+}
+.bookleft button{
+    padding: 15px 25px;
+    margin: 10px 0;
+    background-color: azure;
+    border: 1px solid rgb(220, 227, 220);
+}
+.inputes p{
+    color: red;
+    font-size: 14px;
+}
+@media (min-width:320px) and (max-width:480px){
+    .hoombook{
+        display: block;
+        padding: 75px 0;
+    }
+    .bookleft,.bookright{
+        width: inherit;
+    }
+}

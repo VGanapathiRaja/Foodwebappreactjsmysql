@@ -1,0 +1,62 @@
+.logo{
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.logo .menutoogle{
+    display: none;
+}
+
+header ul li{
+    display: inline-block;
+    padding: 10px;
+    list-style-type: none;
+}
+header ul li:hover{
+    background-color: azure;
+    transition: all 0.5s ease-in-out;
+}
+header ul li a{
+    text-decoration: none;
+    color: blueviolet;
+    font-size: 18px;
+}
+header ul li:hover a{
+    color: black;
+}
+                   
+header .btnonline{
+    background-color: rgb(192, 158, 6);
+    border-radius: 20px;
+    padding: 10px 25px;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: bisque;
+}
+
+@media (min-width:320px) and (max-width:480px){
+    header{
+        display: block;
+        position: relative;
+    }
+    .logo .menutoogle{
+        display: block;
+        font-size: 36px;
+    }
+    header .menus ul li{
+        display: block;
+    }
+    header .logoicon{
+        text-align: center;
+        padding: 10px 0;
+    }
+    header .menus{
+        position: absolute;
+        left: -100%;
+    }
+}

@@ -1,0 +1,53 @@
+footer{
+    background-color: rgb(28, 26, 26);
+    padding: 60px 60px;
+    color: #fff;
+}
+footer ul li{
+    list-style-type: none;
+    padding: 10px 0
+}
+footer ul li a{
+    color: #fff;
+    text-decoration: none;
+}
+footer ul li:hover{
+    color: blueviolet;
+    transition: all 0.5s ease-in;
+}
+footer ul li:hover a{
+    color: blue;
+}
+footer h3{
+    padding: 10px;
+}
+footer .socila ul li{
+    display: inline-block;
+    padding: 10px;
+    background-color: azure;
+    margin: 5px 10px;
+}
+footer p{
+    padding: 10px 0;
+}
+footer .socila ul li a{
+    color: black;
+    font-size: 18px;
+}
+footer .importantlink{
+    text-align: center;
+}
+footer{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+@media (min-width:320px) and (max-width:480px){
+    footer{
+        display: block;
+        position: relative;
+    }
+    
+}
